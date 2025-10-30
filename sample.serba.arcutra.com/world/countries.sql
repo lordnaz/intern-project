@@ -1,0 +1,1 @@
+SELECT * FROM company_client where created_by = 1 ORDER BY name ASC;

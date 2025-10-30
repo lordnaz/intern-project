@@ -1,0 +1,50 @@
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "id" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 6
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "username" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 7
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "password" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 8
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "fullname" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 9
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "nric" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 10
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "bank" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 11
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "bank_acc" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 12
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "phonenum" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 13
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "email" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 14
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "parent" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 15
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "investment" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 16
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "created_at" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 17
+[16-Feb-2024 16:29:28 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "status" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 18
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined variable $email in /home/arcutrac/serba.arcutra.com/ajax_login.php on line 9
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "email" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 6
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "password" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 7
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "fullname" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 8
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "roles" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 9
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "position" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 10
+[16-Feb-2024 16:29:29 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "loginID" in /home/arcutrac/serba.arcutra.com/_process.php on line 342
+[30-Apr-2024 20:40:50 Asia/Kuala_Lumpur] PHP Warning:  Undefined variable $email in /home/arcutrac/serba.arcutra.com/ajax_login.php on line 9
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "email" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 6
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "password" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 7
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "fullname" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 8
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "roles" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 9
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "position" in /home/arcutrac/serba.arcutra.com/ajax_register.php on line 10
+[30-Apr-2024 20:40:52 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "loginID" in /home/arcutrac/serba.arcutra.com/_process.php on line 342
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "id" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 6
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "username" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 7
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "password" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 8
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "fullname" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 9
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "nric" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 10
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "bank" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 11
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "bank_acc" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 12
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "phonenum" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 13
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "email" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 14
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "parent" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 15
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "investment" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 16
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "created_at" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 17
+[30-Apr-2024 20:40:53 Asia/Kuala_Lumpur] PHP Warning:  Undefined array key "status" in /home/arcutrac/serba.arcutra.com/ajax_update.php on line 18
+[26-Jun-2024 16:32:32 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in /home/arcutrac/serba.arcutra.com/_process.php:27
+Stack trace:
+#0 /home/arcutrac/serba.arcutra.com/ajax_login.php(9): Process->checkUserRecord()
+#1 {main}
+  thrown in /home/arcutrac/serba.arcutra.com/_process.php on line 27
+[26-Jun-2024 16:34:55 Asia/Kuala_Lumpur] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in /home/arcutrac/serba.arcutra.com/_process.php:27
+Stack trace:
+#0 /home/arcutrac/serba.arcutra.com/ajax_login.php(9): Process->checkUserRecord()
+#1 {main}
+  thrown in /home/arcutrac/serba.arcutra.com/_process.php on line 27
